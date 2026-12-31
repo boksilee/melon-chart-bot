@@ -26,7 +26,7 @@ jobs:
       group: chart-bot-${{ (github.event.inputs.slot != '' && github.event.inputs.slot) || github.run_id }}
       cancel-in-progress: false
 
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-22.04
     env:
       TZ: Asia/Seoul
       PYTHONPATH: ${{ github.workspace }}/src
